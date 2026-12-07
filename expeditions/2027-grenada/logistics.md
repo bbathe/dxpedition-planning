@@ -2,9 +2,9 @@
 
 | Item | Plan | Status |
 |------|------|--------|
-| Travel to the entity | Delta ticketed 7 December 2026. Comfort Classic (S). Confirmation G3555O. Outbound Sunday 7 March DL2302/DL2781. Return Tuesday 16 March DL2878/DL2395, arrive CVG Wednesday 17 March. | ticketed |
+| Travel to the entity | Delta ticketed 7 December 2026. Comfort Classic (S). Confirmation G3555O. Outbound Sunday 7 March DL2302/DL2781. Return Tuesday 16 March DL2878/DL2395, arrive CVG Wednesday 17 March. Y&R rental request sent 7 December 2026; not confirmed. Hertz backup. Enterprise closed Sundays after 13:00. | ticketed; rental requested |
 | On-site dates (UTC) | Night of 7 March in the south. Licence pickup Monday 8 March, office 08:00–16:00 Atlantic Standard Time (12:00–20:00 UTC). Drive north the same day. Check-in after 17:00 Atlantic Standard Time on 8 March (21:00 UTC). Listing checkout before 10:00 Atlantic Standard Time on 16 March (14:00 UTC). | lodging reserved; flights ticketed; Sunday room TBD |
-| Site / lodging | Garden Bungalow with Spectacular Island View, Sauteurs, Saint Patrick. Entire bungalow. Host is Philip on the listing. | reserved 8–16 March 2027, operator report 7 December 2026 |
+| Site / lodging | Garden Bungalow with Spectacular Island View, Sauteurs, Saint Patrick. Entire bungalow. Host is Philip on the listing. Airbnb total $444.00 USD. | reserved 8–16 March 2027; total stated 7 December 2026 |
 | Power source and fuel | TBD. What the bungalow supplies, and whether a generator is needed. | TBD |
 | Water and food | Kitchen in the bungalow. Food plan TBD. | TBD |
 | Medical and evacuation | TBD. Clinic or hospital for Sauteurs, and evacuation cover. | TBD |
@@ -34,7 +34,19 @@ Sunday 7 March arrival is after sunset planning for a drive north. Sunset at Mau
 
 NTRC is on Maurice Bishop Highway in Grand Anse, about 10 minutes from the airport. A transfer company lists Maurice Bishop to Petite Anse Hotel in Sauteurs at about 46 km and about 1 hour 15 minutes. The bungalow is a 10-minute walk from that hotel. Driving is on the left.
 
-Enterprise at the airport, checked 1 November 2026, lists Tuesday through Saturday 08:00–17:00 local and shows no Sunday or Monday hours. A 15:25 Sunday arrival is after those Sunday times. Plan a taxi Sunday night and a Monday counter if it is open. National’s Maurice Bishop counter requires a home licence in Roman script, a passport, and a Visa or Mastercard in the renter’s name. The counter sells a visitor driving permit, estimated US$25.99, not in the rental rate. The card is authorized for US$1,000 plus the rental. Driving is limited to Grenada.
+Sunday 7 March rental has to clear a 3:25 PM Atlantic Standard Time (19:25 UTC) arrival. Enterprise / True Rentals (Alamo and National at the same counter) does not. Enterprise’s own page, checked 7 December 2026, lists Sunday 08:00–13:00 local and Monday through Saturday 08:00–17:00 (`https://www.enterprise.com/en/car-rental-locations/gd/grenada-maurice-bishop-intl-airport-ze03.html`). After-hours pickup and returns are marked unavailable. Phone (473) 440-4875. The airport car-rental list is at `https://gaa.gd/car-rental/`.
+
+Counters that cover Sunday afternoon, checked 7 December 2026:
+
+| Company | Sunday hours | Contact | Notes |
+|---------|--------------|---------|-------|
+| Y&R Car Rentals | 08:00–22:00 daily (directory listing) | (473) 415-4448 / (473) 444-4448; yrcarrental@gmail.com; `https://carrentalgrenada.com/` | On the airport list. Own site says the desk is at Maurice Bishop and claims 24/7 service. Put DL2781 on the reservation. |
+| Hertz | 09:00–18:00 Sunday on directory listings (Qeeq and place listing); Mon–Sat listed 06:00–20:00 | Airport list: (473) 418-6500 / (473) 439-4224, vaughn_haynes@yahoo.com. Hertz location page shows +1 473-417-9351 (`https://www.hertz.com/us/en/location/grenada/saintgeorges/gndt50`). | Covers a 15:25 arrival if the desk holds those Sunday hours. Confirm when booking. |
+| J & B Auto Rentals | 13:00–21:00 Sunday (directory listing); Mon–Sat 08:00–21:00 | (473) 405-4889 / (473) 435-5029; jbautorentals@gmail.com | On the airport list. |
+
+Primary pick for Sunday night is **Y&R**: published daily hours run past 15:25, and the company is on the airport authority list. On 7 December 2026 the operator reported that a rental request was sent to Y&R. Confirmation, rate, vehicle class, and permit fee are not recorded. Hertz is the backup if Y&R does not confirm. Do not plan on Enterprise for Sunday. Put the flight number on the booking so the desk waits if the flight is late. Return is the morning of Tuesday 16 March.
+
+National’s Maurice Bishop counter, checked 1 November 2026 under True Rentals, requires a home licence in Roman script, a passport, and a Visa or Mastercard in the renter’s name. The counter sells a visitor driving permit, estimated US$25.99, not in the rental rate. The card is authorized for US$1,000 plus the rental. Driving is limited to Grenada. Confirm the same documents with Y&R or Hertz before paying.
 
 ## Sunday night
 
@@ -42,7 +54,7 @@ The Sunday hotel is still TBD. The listing checked for facilities is the Siesta 
 
 ## Site
 
-Listing: `https://www.airbnb.com/rooms/24827078`. Opened 2 November 2026 for 8–15 March, 1 guest. The card showed USD 668 for 7 nights, marked down from $892, and “You won’t be charged yet.” That quote is not the 8–16 reservation. The page lists 6 guests, 3 bedrooms, 4 beds, 2 baths, a kitchen, Wi-Fi, and free parking, and describes a long lawn. Check-in after 5:00 PM local (21:00 UTC). Smoke and carbon monoxide alarms are marked unavailable. On 3 November 2026 the operator asked the host for lawn antennas, nothing on the house, hardware removed before checkout. On 7 December 2026 the operator reported that antenna permission was given before the Airbnb was reserved.
+Listing: `https://www.airbnb.com/rooms/24827078`. Reserved 8–16 March 2027. On 7 December 2026 the operator reported the Airbnb total as $444.00 USD. An earlier 2 November search for 8–15 March showed $668 and is not this reservation. The page lists 6 guests, 3 bedrooms, 4 beds, 2 baths, a kitchen, Wi-Fi, and free parking, and describes a long lawn. Check-in after 5:00 PM local (21:00 UTC). Smoke and carbon monoxide alarms are marked unavailable. On 3 November 2026 the operator asked the host for lawn antennas, nothing on the house, hardware removed before checkout. Antenna permission was given before the reservation.
 
 Petite Anse’s self-catering page, `https://petiteanse.com/self-catering-grenada/`, checked 2 November 2026, still listed this bungalow at US$70 a night and said it was booked until further notice. The reservation is the operator’s report, not a receipt in this repo.
 
